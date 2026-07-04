@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nookka Multicuisine Restaurant - A premium dining experience by Sreelakshmi Gourmet Ventures. Explore our heritage, sub-brands, and exclusive loyalty rewards.">
+  <title>Nookka | Premium Multicuisine Restaurant</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="header-topbar" id="header-topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span>🚚 Safe & Contactless Delivery across Perambra</span>
+        <span class="topbar-divider">|</span>
+        <a href="tel:+919070057006" class="topbar-phone">📞 +91 90 7005 7006</a>
+      </div>
+      <div class="topbar-right">
+        <a href="#loyalty" class="topbar-link">Join Loyalty Club</a>
+        <span class="topbar-divider">|</span>
+        <a href="#locations" class="topbar-link">Locations</a>
+        <div class="topbar-socials">
+          <a href="#" aria-label="Facebook">&#xFB;</a>
+          <a href="#" aria-label="Instagram">&#x1F4F7;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header Section -->
+  <header id="main-header">
+    <div class="container header-container">
+      <a href="#" class="logo-wrapper">
+        <svg class="logo-svg" viewBox="0 0 500 120" width="180" height="44" fill="currentColor">
+          <defs>
+            <mask id="pot-crescent-mask">
+              <rect x="0" y="0" width="500" height="150" fill="white" />
+              <circle cx="106" cy="72" r="20" fill="black" />
+            </mask>
+          </defs>
+          
+          <!-- N -->
+          <text x="25" y="85" font-family="'Cormorant Garamond', serif" font-size="110" font-weight="500">N</text>
+          
+          <!-- Stylized O (Clay Pot with lid & crescent cutout) -->
+          <path d="M 140 72 A 32 32 0 1 1 140 73 Z" stroke="currentColor" stroke-width="8" fill="none" mask="url(#pot-crescent-mask)" />
+          <path d="M 118 42 C 118 36, 162 36, 162 42 C 162 45, 118 45, 118 42 Z" fill="currentColor" />
+          <rect x="131" y="32" width="18" height="6" rx="2" fill="currentColor" />
+          
+          <!-- Stylized O (Clay Pot with spoon) -->
+          <path d="M 230 72 A 32 32 0 1 1 230 73 Z" stroke="currentColor" stroke-width="8" fill="none" />
+          <!-- Spoon -->
+          <path d="M 235 40 L 259 16 C 262 13, 266 17, 263 20 L 241 44 Z" fill="currentColor" />
+          <!-- Lid -->
+          <path d="M 210 44 C 210 38, 250 38, 250 44 C 250 46, 210 46, 210 44 Z" fill="currentColor" />
+
+          <!-- k -->
+          <text x="280" y="85" font-family="'Cormorant Garamond', serif" font-size="110" font-weight="500">k</text>
+          <!-- k -->
+          <text x="345" y="85" font-family="'Cormorant Garamond', serif" font-size="110" font-weight="500">k</text>
+          <!-- a -->
+          <text x="410" y="85" font-family="'Cormorant Garamond', serif" font-size="110" font-weight="500">a</text>
+          
+          <!-- Centered Sub-text with flanking lines -->
+          <line x1="20" y1="108" x2="135" y2="108" stroke="currentColor" stroke-width="1.5" />
+          <text x="250" y="115" font-family="'Cormorant Garamond', serif" font-size="17" font-weight="400" text-anchor="middle" letter-spacing="4px">Multicuisine Restaurant</text>
+          <line x1="365" y1="108" x2="480" y2="108" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+      </a>
+      
+      <nav class="desktop-nav">
+        <ul>
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#sub-brands" class="nav-link">Gourmet Houses</a></li>
+          <li><a href="#loyalty" class="nav-link">Loyalty Club</a></li>
+          <li><a href="#locations" class="nav-link">Locations</a></li>
+        </ul>
+      </nav>
+      
+      <div class="header-actions">
+        <a href="#loyalty" class="btn btn-outline">Join Loyalty</a>
+        <a href="#locations" class="btn btn-solid">Book Table</a>
+      </div>
+      
+      <button class="mobile-menu-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer">
+      <nav>
+        <ul>
+          <li><a href="#story" class="mobile-nav-link">Our Story</a></li>
+          <li><a href="#sub-brands" class="mobile-nav-link">Gourmet Houses</a></li>
+          <li><a href="#loyalty" class="mobile-nav-link">Loyalty Club</a></li>
+          <li><a href="#locations" class="mobile-nav-link">Locations</a></li>
+          <li class="drawer-ctas">
+            <a href="#loyalty" class="btn btn-outline mobile-nav-link">Join Loyalty</a>
+            <a href="#locations" class="btn btn-solid mobile-nav-link">Book Table</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Section 1: Hero Section -->
+    <section id="hero">
+      <!-- Floating Particle Shapes -->
+      <div class="hero-particle p1"></div>
+      <div class="hero-particle p2"></div>
+      <div class="hero-particle p3"></div>
+      <div class="hero-spice sp1">✦</div>
+      <div class="hero-spice sp2">✦</div>
+      <div class="hero-spice sp3">✶</div>
+      <div class="hero-ring r1"></div>
+      <div class="hero-ring r2"></div>
+
+      <div class="container">
+        <div class="row align-items-center hero-container">
+          <div class="col-lg-6 col-12 mb-5 mb-lg-0">
+            <div class="hero-content">
+              <p class="hero-eyebrow">Crispy, every bite counts</p>
+              <h1 class="hero-title">A Living Invitation<br>to <span class="hero-title-accent">Gather.</span></h1>
+              <p class="hero-description">
+                Deep within the heritage of Kerala's indigenous roots, we found a beautiful tribal phrase used to warmly call someone to come and eat: <strong class="brass-highlight">"Nookka."</strong> This single word embodies our entire dining philosophy.
+              </p>
+              <div class="hero-actions">
+                <a href="#story" class="btn btn-solid btn-hero">Discover Our Story</a>
+                <a href="#loyalty" class="btn btn-hero-ghost">Join Loyalty Club</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-12">
+            <div class="hero-visual">
+              <div class="hero-image-wrapper">
+                <img src="nookka_hero_bg.jpg" alt="Fine Culinary Plating" class="hero-img">
+                <div class="brass-border-frame"></div>
+                <!-- Hero image overlay badge -->
+                <div class="hero-img-badge">
+                  <span class="badge-est">Est. 1983</span>
+                  <span class="badge-line"></span>
+                  <span class="badge-loc">Perambra, Kerala</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Scroll down indicator -->
+      <a href="#story" class="hero-scroll-indicator" aria-label="Scroll Down">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Discover More</span>
+      </a>
+    </section>
+
+    <!-- Double Promo Banners -->
+    <section class="promo-banners section-padding">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Banner 1: Nookka Premium -->
+          <div class="col-lg-5 col-12">
+            <div class="promo-card promo-card--nookka">
+              <div class="promo-card-inner">
+                <h5 class="promo-eyebrow">Save 20% Today</h5>
+                <h3 class="promo-title">Chef's Signature<br><span>Feast</span></h3>
+                <p class="promo-desc">An exclusive multicuisine spread curated by our Head Chef — available nightly.</p>
+                <a href="#locations" class="btn btn-solid promo-btn">Book a Table</a>
+              </div>
+              <div class="promo-card-image">
+                <div class="promo-dish-circle"></div>
+              </div>
+            </div>
+          </div>
+          <!-- Banner 2: Bakery & Frookka Combo -->
+          <div class="col-lg-7 col-12">
+            <div class="promo-card promo-card--bakery">
+              <div class="promo-card-inner">
+                <h5 class="promo-eyebrow">Heritage Since 1983</h5>
+                <h3 class="promo-title">Bakery Box &<br><span>Electric Juice</span></h3>
+                <p class="promo-desc">Combine our legendary plum cake box with Frookka's exotic cold-press smoothie for the ultimate Gourmet Club treat.</p>
+                <a href="#loyalty" class="btn btn-solid promo-btn promo-btn--teal">Join Loyalty</a>
+              </div>
+              <div class="promo-card-image">
+                <div class="promo-dish-circle promo-dish-circle--teal"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Menu Highlights -->
+    <section class="menu-highlights section-padding">
+      <div class="container">
+        <div class="row mb-5">
+          <div class="col-12 text-center">
+            <span class="section-tag">Crafted with Love</span>
+            <h2 class="section-title">Our Signature Dishes</h2>
+          </div>
+        </div>
+        <div class="row g-4" id="menu-cards-grid">
+          <!-- Card 1 -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <div class="menu-card">
+              <div class="menu-card-fav">♡</div>
+              <div class="menu-card-img-wrap">
+                <div class="menu-card-img-placeholder nookka-gradient">
+                  <span class="menu-dish-icon">🍽️</span>
+                </div>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-add">
+                  <a href="#loyalty" class="btn-add-cart">🛒 Order Now</a>
+                </div>
+                <div class="menu-card-price">
+                  <span class="price-old">₹450</span>
+                  <span class="price-new">₹380</span>
+                  <span class="price-badge">-15%</span>
+                </div>
+                <h4 class="menu-card-name">Kerala Tandoori Platter</h4>
+                <div class="menu-card-stars">★★★★☆</div>
+                <p class="menu-card-brand">Nookka Multicuisine</p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <div class="menu-card menu-card--active">
+              <div class="menu-card-fav">♡</div>
+              <div class="menu-card-img-wrap">
+                <div class="menu-card-img-placeholder bakery-gradient">
+                  <span class="menu-dish-icon">🎂</span>
+                </div>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-add">
+                  <a href="#loyalty" class="btn-add-cart">🛒 Order Now</a>
+                </div>
+                <div class="menu-card-price">
+                  <span class="price-old">₹350</span>
+                  <span class="price-new">₹280</span>
+                  <span class="price-badge">-20%</span>
+                </div>
+                <h4 class="menu-card-name">Heritage Plum Cake Box</h4>
+                <div class="menu-card-stars">★★★★★</div>
+                <p class="menu-card-brand">Sreelakshmi Bakery</p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <div class="menu-card">
+              <div class="menu-card-fav">♡</div>
+              <div class="menu-card-img-wrap">
+                <div class="menu-card-img-placeholder frookka-gradient">
+                  <span class="menu-dish-icon">🥤</span>
+                </div>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-add">
+                  <a href="#loyalty" class="btn-add-cart">🛒 Order Now</a>
+                </div>
+                <div class="menu-card-price">
+                  <span class="price-old">₹220</span>
+                  <span class="price-new">₹180</span>
+                  <span class="price-badge">-18%</span>
+                </div>
+                <h4 class="menu-card-name">Exotic Cold-Press Smoothie</h4>
+                <div class="menu-card-stars">★★★★☆</div>
+                <p class="menu-card-brand">Frookka Juice Bar</p>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <div class="menu-card">
+              <div class="menu-card-fav">♡</div>
+              <div class="menu-card-img-wrap">
+                <div class="menu-card-img-placeholder grill-gradient">
+                  <span class="menu-dish-icon">🔥</span>
+                </div>
+              </div>
+              <div class="menu-card-body">
+                <div class="menu-card-add">
+                  <a href="#loyalty" class="btn-add-cart">🛒 Order Now</a>
+                </div>
+                <div class="menu-card-price">
+                  <span class="price-old">₹590</span>
+                  <span class="price-new">₹480</span>
+                  <span class="price-badge">-18%</span>
+                </div>
+                <h4 class="menu-card-name">Nookka Grill Cloche</h4>
+                <div class="menu-card-stars">★★★★★</div>
+                <p class="menu-card-brand">Nookka Multicuisine</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-5">
+          <a href="#loyalty" class="btn btn-solid">🛒 View Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delivery Callout Banner -->
+    <section class="delivery-banner section-padding">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 col-12">
+            <div class="delivery-content">
+              <span class="section-tag">Fast & Fresh</span>
+              <h2 class="section-title">Order Straight<br>to Your Door.</h2>
+              <p class="delivery-desc">From Nookka's freshly plated multicuisine mains to Sreelakshmi Bakery pastries and Frookka cold-pressed juices — delivered fresh, fast, and safely across Perambra.</p>
+              <div class="delivery-meta">
+                <div class="delivery-meta-item">
+                  <span class="delivery-icon">📞</span>
+                  <div>
+                    <span class="delivery-label">Order Hotline</span>
+                    <a href="tel:+919070057006" class="delivery-phone">+91 90 7005 7006</a>
+                  </div>
+                </div>
+                <div class="delivery-meta-item">
+                  <span class="delivery-icon">🕐</span>
+                  <div>
+                    <span class="delivery-label">Hours</span>
+                    <span class="delivery-hours">Daily: 11:30 AM – 11:00 PM</span>
+                  </div>
+                </div>
+              </div>
+              <a href="#locations" class="btn btn-solid mt-4">Find Nearest Location</a>
+            </div>
+          </div>
+          <div class="col-lg-6 col-12">
+            <div class="delivery-visual">
+              <div class="delivery-visual-ring r1"></div>
+              <div class="delivery-visual-ring r2"></div>
+              <div class="delivery-card-stack">
+                <div class="dcard dcard-1">
+                  <span class="dcard-icon">🍽️</span>
+                  <div><strong>Nookka Grill</strong><br><small>Ready in 30 min</small></div>
+                </div>
+                <div class="dcard dcard-2">
+                  <span class="dcard-icon">🎂</span>
+                  <div><strong>Bakery Box</strong><br><small>Fresh baked daily</small></div>
+                </div>
+                <div class="dcard dcard-3">
+                  <span class="dcard-icon">🥤</span>
+                  <div><strong>Frookka Smoothie</strong><br><small>Cold-pressed today</small></div>
+                </div>
+              </div>
+              <div class="delivery-badge-free">
+                <span>Free</span>
+                <small>Delivery</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Our Story / Heritage -->
+    <section id="story" class="section-padding">
+      <div class="container story-container">
+        <div class="row align-items-center story-grid">
+          <div class="col-lg-5 col-12 order-2 order-lg-1 mb-4 mb-lg-0">
+            <div class="story-image-block">
+              <img src="sreelakshmi_heritage.jpg" alt="Heritage Sreelakshmi Bakery" class="story-img">
+              <div class="story-img-label">Sreelakshmi Bakery, Perambra (c. 1983)</div>
+            </div>
+          </div>
+          <div class="col-lg-7 col-12 order-1 order-lg-2">
+            <div class="story-text-block">
+              <span class="section-tag">Since 1983</span>
+              <h2 class="section-title">The Heart Behind<br>the Counter.</h2>
+              <p class="story-paragraph">
+                The years have shaped us, and our culinary boundaries have grown from local bakery treats to a rich canvas of global cuisines. Yet, the heart behind the counter remains exactly the same.
+              </p>
+              <p class="story-paragraph">
+                When we transition from our heritage roots at <strong>Sreelakshmi Bakery</strong> to the modern tables of <strong>Nookka</strong>, we carry that exact same dedication to flavor, quality, and warmth. The street outside may evolve, but our invitation to come, sit, and share a meal remains timeless.
+              </p>
+              
+              <div class="founder-highlight">
+                <div class="founder-quote">
+                  "For over four decades, our founder, Babuettan, has been right there on the shop floor—meticulously supervising the kitchen, greeting generations of customers, and ensuring that every single item leaving the counter carries the golden standard of perfection."
+                </div>
+                <div class="founder-info">
+                  <span class="founder-name">K. Babu</span>
+                  <span class="founder-title">Founder, Sreelakshmi Gourmet Ventures</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Highlighted Sub-Brand Showcase -->
+    <section id="sub-brands" class="section-padding">
+      <div class="container">
+        <div class="showcase-header">
+          <span class="section-tag">A Corporate Unit of Sreelakshmi Gourmet Ventures LLP</span>
+          <h2 class="section-title text-center">Three Culinary Worlds. One Table.</h2>
+          <p class="showcase-lead text-center">
+            Our corporate family brings you three distinct culinary experiences across Perambra, ensuring that whether you are looking for a celebratory feast, a nostalgic bite, or a refreshing break, we have a seat waiting for you.
+          </p>
+        </div>
+        
+        <!-- Interactive Brand Tabs -->
+        <div class="brand-tabs">
+          <button class="brand-tab active" data-brand="nookka">
+            <span class="tab-font-serif">Nookka</span>
+            <span class="tab-subtitle">Multicuisine Restaurant</span>
+          </button>
+          <button class="brand-tab" data-brand="bakery">
+            <span class="tab-font-classic">Sreelakshmi Bakery</span>
+            <span class="tab-subtitle">Heritage Est. 1983</span>
+          </button>
+          <button class="brand-tab" data-brand="frookka">
+            <span class="tab-font-playful">Frookka</span>
+            <span class="tab-subtitle">Vibrant Fruit Concept</span>
+          </button>
+        </div>
+               <!-- Brand Content Container (Dynamic Theme class) -->
+        <div class="brand-showcase-box theme-nookka" id="brand-showcase">
+          
+          <!-- Content 1: Nookka -->
+          <div class="brand-content active" id="content-nookka">
+            <div class="row align-items-center brand-grid">
+              <div class="col-lg-6 col-12 mb-4 mb-lg-0">
+                <div class="brand-text">
+                  <span class="brand-badge">Premium Dining</span>
+                  <h3 class="brand-name font-nookka">Nookka Multicuisine</h3>
+                  <p class="brand-desc">
+                    Our premium dining destination that transforms the simple human bond of hunger into a global culinary exploration, welcoming you to share flavors from around the world.
+                  </p>
+                  <ul class="brand-features">
+                    <li><strong>Curated Global Menu</strong>: A synthesis of local Kerala spices and continental cooking techniques.</li>
+                    <li><strong>Atmospheric Dining</strong>: High-end, moody editorial design language translated to physical space.</li>
+                    <li><strong>Signature Plating</strong>: Artfully composed dishes that celebrate raw ingredients.</li>
+                  </ul>
+                  <div class="brand-cta-wrapper">
+                    <a href="#locations" class="btn btn-solid">Book a Table at Nookka</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6 col-12">
+                <div class="brand-visual">
+                  <!-- SVG Illustration with Micro-animations -->
+                  <div class="illustration-container nookka-illus">
+                    <svg viewBox="0 0 400 400" width="100%" height="100%">
+                      <circle cx="200" cy="200" r="160" fill="rgba(197, 168, 128, 0.03)" stroke="rgba(197, 168, 128, 0.15)" stroke-width="2"/>
+                      <!-- Elegant Dining Setting Line Art -->
+                      <g class="illus-cloche">
+                        <path d="M 120 220 L 280 220 L 280 225 L 120 225 Z" fill="var(--color-brass)" />
+                        <path d="M 130 220 C 130 140, 270 140, 270 220 Z" fill="none" stroke="var(--color-brass)" stroke-width="4" />
+                        <circle cx="200" cy="140" r="12" fill="var(--color-brass)" />
+                        <!-- Steam curves -->
+                        <path class="steam steam-1" d="M 180 110 Q 190 95, 185 80" fill="none" stroke="rgba(197, 168, 128, 0.4)" stroke-width="2" stroke-linecap="round"/>
+                        <path class="steam steam-2" d="M 200 105 Q 210 90, 205 75" fill="none" stroke="rgba(197, 168, 128, 0.4)" stroke-width="2" stroke-linecap="round"/>
+                        <path class="steam steam-3" d="M 220 110 Q 230 95, 225 80" fill="none" stroke="rgba(197, 168, 128, 0.4)" stroke-width="2" stroke-linecap="round"/>
+                      </g>
+                      <!-- Background stars / sparks -->
+                      <path d="M 100 130 L 105 135 L 100 140 L 95 135 Z" fill="var(--color-brass)" opacity="0.6" />
+                      <path d="M 300 130 L 305 135 L 300 140 L 295 135 Z" fill="var(--color-brass)" opacity="0.6" />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Content 2: Sreelakshmi Bakery -->
+          <div class="brand-content" id="content-bakery">
+            <div class="row align-items-center brand-grid">
+              <div class="col-lg-6 col-12 mb-4 mb-lg-0">
+                <div class="brand-text">
+                  <span class="brand-badge badge-bakery">Heritage Foundation</span>
+                  <h3 class="brand-name font-bakery">Sreelakshmi Bakery</h3>
+                  <p class="brand-desc">
+                    The legendary foundation of our culinary journey since 1983, serving generations of families with our time-honored, freshly baked signature treats across 4 iconic locations.
+                  </p>
+                  <div class="bakery-mini-pillars">
+                    <div class="mini-pillar">
+                      <span class="p-num">01</span>
+                      <span class="p-name">Opposite Bus Stand</span>
+                    </div>
+                    <div class="mini-pillar">
+                      <span class="p-num">02</span>
+                      <span class="p-name">Chenoli Road</span>
+                    </div>
+                    <div class="mini-pillar">
+                      <span class="p-num">03</span>
+                      <span class="p-name">Opposite Fish Market</span>
+                    </div>
+                    <div class="mini-pillar">
+                      <span class="p-num">04</span>
+                      <span class="p-name">Bypass Flagship</span>
+                    </div>
+                  </div>
+                  <div class="brand-cta-wrapper">
+                    <a href="#locations" class="btn btn-bakery">View Bakery Details</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6 col-12">
+                <div class="brand-visual">
+                  <div class="illustration-container bakery-illus">
+                    <svg viewBox="0 0 400 400" width="100%" height="100%">
+                      <circle cx="200" cy="200" r="160" fill="none" stroke="rgba(201, 76, 50, 0.15)" stroke-width="2"/>
+                      <!-- Vintage baking / wheat logo -->
+                      <g class="illus-oven-g">
+                        <path d="M 120 250 L 280 250 C 280 180, 120 180, 120 250 Z" fill="none" stroke="var(--color-bakery-primary)" stroke-width="4" />
+                        <line x1="120" y1="250" x2="280" y2="250" stroke="var(--color-bakery-primary)" stroke-width="6" />
+                        <!-- Bread loaf inside -->
+                        <path class="bread-glow" d="M 150 245 C 150 220, 250 220, 250 245 Z" fill="rgba(201, 76, 50, 0.2)" stroke="var(--color-bakery-primary)" stroke-width="2" />
+                        <!-- Steam/Heat waves -->
+                        <path class="heat-wave" d="M 170 200 Q 180 190, 175 180" fill="none" stroke="var(--color-bakery-primary)" stroke-width="2" opacity="0.6"/>
+                        <path class="heat-wave wave-delay" d="M 200 195 Q 210 185, 205 175" fill="none" stroke="var(--color-bakery-primary)" stroke-width="2" opacity="0.6"/>
+                        <path class="heat-wave" d="M 230 200 Q 240 190, 235 180" fill="none" stroke="var(--color-bakery-primary)" stroke-width="2" opacity="0.6"/>
+                        <!-- Wheat ears -->
+                        <path d="M 120 280 Q 200 290, 280 280" fill="none" stroke="var(--color-bakery-primary)" stroke-width="2" stroke-dasharray="5 5"/>
+                      </g>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Content 3: Frookka -->
+          <div class="brand-content" id="content-frookka">
+            <div class="row align-items-center brand-grid">
+              <div class="col-lg-6 col-12 mb-4 mb-lg-0">
+                <div class="brand-text">
+                  <span class="brand-badge badge-frookka">Vibrant Concept</span>
+                  <h3 class="brand-name font-frookka">Frookka Fruit Concept</h3>
+                  <p class="brand-desc">
+                    Our vibrant, specialized fruit concept store dedicated to bringing you nature's finest picks, serving premium exotic fruits, freshly whipped shakes, and healthy local refreshments.
+                  </p>
+                  <ul class="brand-features frookka-list">
+                    <li><strong>Exotic Fruits</strong>: Imported and organic premium seasonal collections.</li>
+                    <li><strong>Freshly Whipped</strong>: Natural shakes, mocktails, and fresh juice, zero added sugar.</li>
+                    <li><strong>Electric Energy</strong>: A modern pitstop for the active lifestyle.</li>
+                  </ul>
+                  <div class="brand-cta-wrapper">
+                    <a href="#loyalty" class="btn btn-frookka">Earn Juice Rewards</a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6 col-12">
+                <div class="brand-visual">
+                  <div class="illustration-container frookka-illus">
+                    <svg viewBox="0 0 400 400" width="100%" height="100%">
+                      <circle cx="200" cy="200" r="160" fill="none" stroke="rgba(0, 242, 254, 0.15)" stroke-width="2"/>
+                      <!-- Electric Fruit Shake / Cocktail Cup -->
+                      <g class="illus-drink">
+                        <!-- Straw -->
+                        <line class="straw-anim" x1="220" y1="120" x2="250" y2="70" stroke="var(--color-frookka-primary)" stroke-width="6" stroke-linecap="round" />
+                        <!-- Cup body -->
+                        <path d="M 150 150 L 165 280 C 165 290, 235 290, 235 280 L 250 150 Z" fill="none" stroke="var(--color-frookka-primary)" stroke-width="4" />
+                        <!-- Lid -->
+                        <ellipse cx="200" cy="150" rx="55" ry="10" fill="var(--color-frookka-bg)" stroke="var(--color-frookka-primary)" stroke-width="4" />
+                        <!-- Liquid level -->
+                        <path class="liquid-wave" d="M 160 210 Q 180 200, 200 210 T 240 210 L 233 275 C 233 282, 167 282, 167 275 Z" fill="rgba(0, 242, 254, 0.25)" />
+                        <!-- Bubbles -->
+                        <circle class="bubble b1" cx="180" cy="240" r="4" fill="var(--color-frookka-primary)" />
+                        <circle class="bubble b2" cx="210" cy="230" r="6" fill="var(--color-frookka-primary)" />
+                        <circle class="bubble b3" cx="195" cy="260" r="5" fill="var(--color-frookka-primary)" />
+                        <circle class="bubble b4" cx="220" cy="250" r="3" fill="var(--color-frookka-primary)" />
+                      </g>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Loyalty Program Primitive -->
+    <section id="loyalty" class="section-padding">
+      <div class="container">
+        <div class="loyalty-header text-center">
+          <span class="section-tag">Sreelakshmi Gourmet Club</span>
+          <h2 class="section-title">Loyalty is Deliciously Rewarded.</h2>
+          <p class="loyalty-lead">
+            Dine across our three gourmet houses, earn points, and redeem them for signature delights. Sign up today and instantly receive <span class="accent-glow">100 welcome points</span>.
+          </p>
+        </div>
+        
+        <div class="row loyalty-dashboard g-4">
+          <!-- Left: Tier and Progress Bar -->
+          <div class="col-lg-6 col-12">
+            <div class="loyalty-status-card h-100">
+              <div class="user-tier-info">
+                <div class="tier-indicator">
+                  <span class="tier-label">Your Current Tier</span>
+                  <h3 class="tier-value" id="current-tier-text">Bronze</h3>
+                </div>
+                <div class="points-indicator">
+                  <span class="points-val" id="current-points-display">100</span>
+                  <span class="points-lbl">Points</span>
+                </div>
+              </div>
+              
+              <!-- Dynamic Progress Bar -->
+              <div class="progress-bar-container">
+                <div class="progress-bar-rail">
+                  <div class="progress-bar-fill" id="points-progress-bar" style="width: 20%;"></div>
+                </div>
+                <div class="progress-milestones">
+                  <span class="milestone active" style="left: 0%;">Bronze<br><small>0 pts</small></span>
+                  <span class="milestone" style="left: 33.33%;">Silver<br><small>250 pts</small></span>
+                  <span class="milestone" style="left: 66.66%;">Gold<br><small>500 pts</small></span>
+                  <span class="milestone" style="left: 100%;">Platinum<br><small>1000 pts</small></span>
+                </div>
+              </div>
+              
+              <!-- Points Simulator (Interactive element to show responsiveness) -->
+              <div class="loyalty-simulator">
+                <span class="sim-title">Simulate Your Experience</span>
+                <p class="sim-desc">Click actions below to see how dining dynamically elevates your status and unlocks rewards:</p>
+                <div class="sim-buttons">
+                  <button class="btn btn-sim" id="sim-frookka" data-points="50">
+                    <span>🥤 Visit Frookka</span>
+                    <strong>+50 pts</strong>
+                  </button>
+                  <button class="btn btn-sim" id="sim-bakery" data-points="80">
+                    <span>🥐 Shop at Bakery</span>
+                    <strong>+80 pts</strong>
+                  </button>
+                  <button class="btn btn-sim" id="sim-nookka" data-points="150">
+                    <span>🍽️ Dine at Nookka</span>
+                    <strong>+150 pts</strong>
+                  </button>
+                  <button class="btn btn-sim-reset" id="sim-reset">Reset Points</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right: Reward Store Grid -->
+          <div class="col-lg-6 col-12">
+            <div class="loyalty-store">
+              <h4 class="store-title">The Gourmet Reward Store</h4>
+              <div class="reward-grid" id="reward-store-grid">
+                
+                <!-- Reward Card 1 -->
+                <div class="reward-card locked" data-cost="150" id="reward-1">
+                  <div class="reward-cost">150 Pts</div>
+                  <div class="reward-brand brand-frookka-color">Frookka</div>
+                  <h5 class="reward-name">Free Signature Smoothie</h5>
+                  <p class="reward-description">Redeem for any fresh, cold-pressed exotic fruit smoothie.</p>
+                  <button class="btn btn-reward" disabled>Need 50 more pts</button>
+                </div>
+                
+                <!-- Reward Card 2 -->
+                <div class="reward-card locked" data-cost="250" id="reward-2">
+                  <div class="reward-cost">250 Pts</div>
+                  <div class="reward-brand brand-bakery-color">Sreelakshmi Bakery</div>
+                  <h5 class="reward-name">Heritage Plum Cake Box</h5>
+                  <p class="reward-description">A half-kilogram box of our legendary rich plum cake.</p>
+                  <button class="btn btn-reward" disabled>Need 150 more pts</button>
+                </div>
+                
+                <!-- Reward Card 3 -->
+                <div class="reward-card locked" data-cost="500" id="reward-3">
+                  <div class="reward-cost">500 Pts</div>
+                  <div class="reward-brand brand-nookka-color">Nookka</div>
+                  <h5 class="reward-name">Chef's Gourmet Dessert</h5>
+                  <p class="reward-description">A signature dessert crafted live at your table side.</p>
+                  <button class="btn btn-reward" disabled>Need 400 more pts</button>
+                </div>
+                
+                <!-- Reward Card 4 -->
+                <div class="reward-card locked" data-cost="800" id="reward-4">
+                  <div class="reward-cost">800 Pts</div>
+                  <div class="reward-brand brand-nookka-color">Nookka</div>
+                  <h5 class="reward-name">Complimentary Main Course</h5>
+                  <p class="reward-description">Any premium global main dish from our menu.</p>
+                  <button class="btn btn-reward" disabled>Need 700 more pts</button>
+                </div>
+                
+              </div>
+              
+              <div class="loyalty-cta-container">
+                <a href="#loyalty" class="btn btn-solid btn-full" id="loyalty-join-btn">Join Sreelakshmi Gourmet Club</a>
+                <span class="loyalty-subtext">No membership fees. Instant sign-up with phone number.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Moody Editorial Gallery -->
+    <section id="gallery" class="section-padding">
+      <div class="container">
+        <div class="gallery-header">
+          <span class="section-tag">Behind the Scenes</span>
+          <h2 class="section-title">The Culinary Canvas.</h2>
+        </div>
+        
+        <div class="gallery-slider-container" id="editorial-slider">
+          
+          <!-- Slide Wrapper -->
+          <div class="slider-wrapper">
+            
+            <!-- Slide 1: Kitchen -->
+            <div class="gallery-slide active" data-slide="0">
+              <img src="nookka_kitchen.jpg" alt="Chef preparing food in kitchen" class="slide-img">
+              <div class="slide-caption-box">
+                <span class="slide-num">01 / The kitchen</span>
+                <h4 class="slide-title">The Fire & The Steam</h4>
+                <p class="slide-description">Witness the live craft on the kitchen floor under the meticulous supervision of our chefs.</p>
+              </div>
+            </div>
+            
+            <!-- Slide 2: Ingredients -->
+            <div class="gallery-slide" data-slide="1">
+              <img src="nookka_ingredients.jpg" alt="Raw Indian spices" class="slide-img">
+              <div class="slide-caption-box">
+                <span class="slide-num">02 / The ingredients</span>
+                <h4 class="slide-title">Crossroads of Spice</h4>
+                <p class="slide-description">Honest hospitality begins with authentic, raw Kerala spices and premium fresh ingredients.</p>
+              </div>
+            </div>
+            
+            <!-- Slide 3: Plating -->
+            <div class="gallery-slide" data-slide="2">
+              <img src="nookka_plating.jpg" alt="Gourmet dessert plating" class="slide-img">
+              <div class="slide-caption-box">
+                <span class="slide-num">03 / The plating</span>
+                <h4 class="slide-title">Art of Gathering</h4>
+                <p class="slide-description">Every dish is artfully plated to recreate that exact, precious moment of sharing a meal.</p>
+              </div>
+            </div>
+            
+          </div>
+          
+          <!-- Controls -->
+          <button class="slider-arrow prev-arrow" id="slider-prev" aria-label="Previous Slide">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <button class="slider-arrow next-arrow" id="slider-next" aria-label="Next Slide">
+            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+          
+          <!-- Indicators -->
+          <div class="slider-indicators">
+            <button class="indicator-dot active" data-slide-to="0"></button>
+            <button class="indicator-dot" data-slide-to="1"></button>
+            <button class="indicator-dot" data-slide-to="2"></button>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Locations & Pillars -->
+    <section id="locations" class="section-padding">
+      <div class="container">
+        <div class="locations-header text-center">
+          <span class="section-tag">Perambra Operations</span>
+          <h2 class="section-title">Growing with Perambra: Our 4 Pillars</h2>
+          <p class="locations-lead">
+            What started as a single storefront grew alongside the community that loved us. Today, the Sreelakshmi legacy thrives across four distinct locations in town, serving as the proud local pillars of our parent brand.
+          </p>
+        </div>
+        
+        <div class="row locations-grid g-4">
+          
+          <!-- Pillar 1 -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <div class="location-card h-100">
+              <div class="loc-header">
+                <span class="loc-number">01</span>
+                <h3 class="loc-title">Opposite Bus Stand</h3>
+              </div>
+              <p class="loc-description">
+                The bustling heart of our daily rush, welcoming travelers and locals alike with warm, fresh-out-of-the-oven treats.
+              </p>
+              <div class="loc-footer">
+                <span class="loc-type">Bakery Express</span>
+                <a href="tel:7034405075" class="loc-phone">📞 7034 40 50 75</a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Pillar 2 -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <div class="location-card h-100">
+              <div class="loc-header">
+                <span class="loc-number">02</span>
+                <h3 class="loc-title">Chenoli Road</h3>
+              </div>
+              <p class="loc-description">
+                A neighborhood favorite, serving local families their daily baking staples with the same warmth we had in 1983.
+              </p>
+              <div class="loc-footer">
+                <span class="loc-type">Bakery & Cafe</span>
+                <a href="tel:7034405075" class="loc-phone">📞 7034 40 50 75</a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Pillar 3 -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <div class="location-card h-100">
+              <div class="loc-header">
+                <span class="loc-number">03</span>
+                <h3 class="loc-title">Opposite Fish Market</h3>
+              </div>
+              <p class="loc-description">
+                The lively market hub where tradition meets flavor, keeping Perambra energized through the busiest market hours.
+              </p>
+              <div class="loc-footer">
+                <span class="loc-type">Bakery Express</span>
+                <a href="tel:7034405075" class="loc-phone">📞 7034 40 50 75</a>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Pillar 4 -->
+          <div class="col-lg-3 col-md-6 col-12">
+            <div class="location-card flagship h-100">
+              <div class="flagship-badge">Flagship Destination</div>
+              <div class="loc-header">
+                <span class="loc-number">04</span>
+                <h3 class="loc-title">Bypass Road</h3>
+              </div>
+              <p class="loc-description">
+                Our latest modern destination, bridging our time-honored bakery heritage with the contemporary future of the Nookka brand.
+              </p>
+              <div class="loc-footer">
+                <span class="loc-type">Multicuisine & Cafe</span>
+                <a href="tel:04962610600" class="loc-phone">📞 0496 2610 600</a>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="main-footer">
+    <div class="container footer-container">
+      <div class="row footer-grid g-4">
+        
+        <!-- Col 1: Brand Info -->
+        <div class="col-lg-4 col-md-6 col-12 mb-4 mb-lg-0">
+          <div class="footer-brand-info">
+            <div class="footer-logo">
+              <svg class="logo-svg" viewBox="0 0 500 120" width="160" height="39" fill="currentColor">
+                <defs>
+                  <mask id="pot-crescent-mask-footer">
+                    <rect x="0" y="0" width="500" height="150" fill="white" />
+                    <circle cx="106" cy="72" r="20" fill="black" />
+                  </mask>
+                </defs>
+                
+                <!-- N -->
+                <text x="25" y="85" font-family="'Cormorant Garamond', serif" font-size="110" font-weight="500">N</text>
+                
+                <!-- Stylized O (Clay Pot with lid & crescent cutout) -->
+                <path d="M 140 72 A 32 32 0 1 1 140 73 Z" stroke="currentColor" stroke-width="8" fill="none" mask="url(#pot-crescent-mask-footer)" />
+                <path d="M 118 42 C 118 36, 162 36, 162 42 C 162 45, 118 45, 118 42 Z" fill="currentColor" />
+                <rect x="131" y="32" width="18" height="6" rx="2" fill="currentColor" />
+                
+                <!-- Stylized O (Clay Pot with spoon) -->
+                <path d="M 230 72 A 32 32 0 1 1 230 73 Z" stroke="currentColor" stroke-width="8" fill="none" />
+                <!-- Spoon -->
+                <path d="M 235 40 L 259 16 C 262 13, 266 17, 263 20 L 241 44 Z" fill="currentColor" />
+                <!-- Lid -->
+                <path d="M 210 44 C 210 38, 250 38, 250 44 C 250 46, 210 46, 210 44 Z" fill="currentColor" />
+
+                <!-- k -->
+                <text x="280" y="85" font-family="'Cormorant Garamond', serif" font-size="110" font-weight="500">k</text>
+                <!-- k -->
+                <text x="345" y="85" font-family="'Cormorant Garamond', serif" font-size="110" font-weight="500">k</text>
+                <!-- a -->
+                <text x="410" y="85" font-family="'Cormorant Garamond', serif" font-size="110" font-weight="500">a</text>
+                
+                <!-- Centered Sub-text with flanking lines -->
+                <line x1="20" y1="108" x2="135" y2="108" stroke="currentColor" stroke-width="1.5" />
+                <text x="250" y="115" font-family="'Cormorant Garamond', serif" font-size="17" font-weight="400" text-anchor="middle" letter-spacing="4px">Multicuisine Restaurant</text>
+                <line x1="365" y1="108" x2="480" y2="108" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+            </div>
+            <p class="footer-desc">
+              A corporate unit of <strong>Sreelakshmi Gourmet Ventures LLP</strong>. Bringing distinct culinary worlds together under a single standard of perfection since 1983.
+            </p>
+            <div class="corporate-address">
+              <span>📍 Near LIC Office, New Bypass, Perambra</span>
+              <span>📞 Delivery: +91 90 7005 7006</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Col 2: Brand Concepts -->
+        <div class="col-lg-2 col-md-3 col-6">
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Our Houses</h4>
+            <ul>
+              <li><a href="#sub-brands">Nookka Multicuisine</a></li>
+              <li><a href="#sub-brands">Sreelakshmi Bakery</a></li>
+              <li><a href="#sub-brands">Frookka Juice & Fruits</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Col 3: Navigation -->
+        <div class="col-lg-2 col-md-3 col-6">
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Explore</h4>
+            <ul>
+              <li><a href="#story">Our Story</a></li>
+              <li><a href="#loyalty">Gourmet Club</a></li>
+              <li><a href="#locations">Store Locations</a></li>
+              <li><a href="#locations">Table Reservation</a></li>
+            </ul>
+          </div>
+        </div>
+        
+        <!-- Col 4: Contact & Hours -->
+        <div class="col-lg-4 col-md-6 col-12">
+          <div class="footer-links-col">
+            <h4 class="footer-col-title">Dining Hours</h4>
+            <p class="hours-text"><strong>Nookka Multicuisine</strong><br>Daily: 11:30 AM – 11:00 PM</p>
+            <p class="hours-text"><strong>Sreelakshmi Bakery</strong><br>Daily: 7:00 AM – 9:30 PM</p>
+          </div>
+        </div>
+        
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Sreelakshmi Gourmet Ventures LLP. All Rights Reserved. Crafted for high-end editorial experiences.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
