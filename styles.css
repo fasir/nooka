@@ -1254,7 +1254,7 @@ video {
 }
 
 .menu-card-body {
-  padding: 1.4rem 1.4rem 1.6rem;
+  padding: 15px;
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
@@ -1582,6 +1582,10 @@ video {
 @media (max-width: 768px) {
   .hero-scroll-indicator {
     display: none;
+  }
+
+  .menu-card-bod {
+    padding: 10px;
   }
 }
 
