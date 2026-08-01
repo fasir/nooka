@@ -181,11 +181,38 @@ document.addEventListener('DOMContentLoaded', () => {
   // Initial update call
   updateLoyaltySystem();
 
+  // Interactive Menu Category Filter Tabs
+  const menuFilterBtns = document.querySelectorAll('.menu-filter-btn');
+  const menuItemCols = document.querySelectorAll('.menu-item-col');
+
+  if (menuFilterBtns.length > 0 && menuItemCols.length > 0) {
+    menuFilterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        // Toggle active filter button
+        menuFilterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const filterVal = btn.dataset.filter;
+
+        menuItemCols.forEach(col => {
+          if (filterVal === 'all' || col.dataset.category === filterVal) {
+            col.style.display = 'block';
+            col.style.opacity = '1';
+          } else {
+            col.style.display = 'none';
+            col.style.opacity = '0';
+          }
+        });
+      });
+    });
+  }
+
   // Editorial Gallery Slider Logic
   const slides = document.querySelectorAll('.gallery-slide');
   const prevBtn = document.getElementById('slider-prev');
   const nextBtn = document.getElementById('slider-next');
   const dots = document.querySelectorAll('.indicator-dot');
+  const thumbBtns = document.querySelectorAll('.thumb-btn');
   const sliderContainer = document.getElementById('editorial-slider');
   
   let currentSlideIndex = 0;
@@ -193,16 +220,20 @@ document.addEventListener('DOMContentLoaded', () => {
   const slideDuration = 5000; // 5 seconds auto-advance
 
   function showSlide(index) {
-    // Remove active class from current slide and dot
+    if (!slides.length) return;
+
+    // Remove active class from current slide, dot, and thumb
     slides[currentSlideIndex].classList.remove('active');
-    dots[currentSlideIndex].classList.remove('active');
+    if (dots[currentSlideIndex]) dots[currentSlideIndex].classList.remove('active');
+    if (thumbBtns[currentSlideIndex]) thumbBtns[currentSlideIndex].classList.remove('active');
 
     // Update index
     currentSlideIndex = (index + slides.length) % slides.length;
 
-    // Add active class to new slide and dot
+    // Add active class to new slide, dot, and thumb
     slides[currentSlideIndex].classList.add('active');
-    dots[currentSlideIndex].classList.add('active');
+    if (dots[currentSlideIndex]) dots[currentSlideIndex].classList.add('active');
+    if (thumbBtns[currentSlideIndex]) thumbBtns[currentSlideIndex].classList.add('active');
   }
 
   function nextSlide() {
@@ -226,7 +257,7 @@ document.addEventListener('DOMContentLoaded', () => {
     prevBtn.addEventListener('click', () => {
       prevSlide();
       stopAutoAdvance();
-      startAutoAdvance(); // Reset timer on click
+      startAutoAdvance();
     });
   }
 
@@ -234,7 +265,7 @@ document.addEventListener('DOMContentLoaded', () => {
     nextBtn.addEventListener('click', () => {
       nextSlide();
       stopAutoAdvance();
-      startAutoAdvance(); // Reset timer on click
+      startAutoAdvance();
     });
   }
 
@@ -242,7 +273,15 @@ document.addEventListener('DOMContentLoaded', () => {
     dot.addEventListener('click', () => {
       showSlide(idx);
       stopAutoAdvance();
-      startAutoAdvance(); // Reset timer on click
+      startAutoAdvance();
+    });
+  });
+
+  thumbBtns.forEach((thumb, idx) => {
+    thumb.addEventListener('click', () => {
+      showSlide(idx);
+      stopAutoAdvance();
+      startAutoAdvance();
     });
   });
 
